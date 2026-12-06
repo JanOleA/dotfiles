@@ -271,17 +271,6 @@ set $base #1e1e2e
 set $mantle #181825
 set $crust #11111b
 
-# SwayFX eye candy
-#blur enable
-#blur_passes 3
-#blur_radius 4
-#blur_noise 0.15
-#blur_brightness 0.8
-#blur_saturation 0.8
-#corner_radius 5
-#shadows enable
-#animation_duration_ms 100
-
 # Custom binds
 bindsym $mod+l exec dms ipc call lock lock
 bindsym $mod+Shift+s exec systemctl suspend
