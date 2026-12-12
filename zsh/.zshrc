@@ -15,6 +15,9 @@ if [[ -f /etc/arch-release ]]; then
     alias cat='bat --tabs 8'
 elif [[ -f /etc/fedora-release ]]; then
     alias cat='bat --tabs 8'
+    alias eobox12="distrobox enter eo-deb-12 -- /bin/bash"
+    alias eobox11="distrobox enter eo-deb-11 -- /bin/bash"
+    alias eobox10="distrobox enter eo-deb-10 -- /bin/bash"
 elif [[ -f /etc/lfs-release ]]; then
     alias cat='bat --tabs 8'
 else
